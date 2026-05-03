@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Support Services | AR IT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Google Sans', sans-serif; font-weight: 400; }
+        
+        .hero-gradient { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-shadow { box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        
+        .service-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+        }
+        
+        .process-step {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .process-step:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-teal-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-laptop text-white"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gray-800">AR IT Solutions</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-teal-500 transition">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-teal-500 transition">Services</a>
+                    <a href="about.html" class="text-gray-600 hover:text-teal-500 transition">About</a>
+                    <a href="#" class="text-gray-600 hover:text-teal-500 transition">Contact</a>
+                </div>
+                <button class="bg-teal-500 text-white px-6 py-2 rounded-full hover:bg-teal-600 transition hidden md:block">
+                    Get Started
+                </button>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="outline-none mobile-menu-button">
+                        <svg class="w-6 h-6 text-gray-800" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                            <path d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu hidden md:hidden">
+            <ul class="">
+                <li><a href="index.html" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Home</a></li>
+                <li><a href="services.html" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Services</a></li>
+                <li><a href="about.html" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">About</a></li>
+                <li><a href="#" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Contact</a></li>
+                <li><button class="w-full text-left block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300 text-teal-600 font-semibold">Get Started</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="w-20 h-20 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-headset text-green-600 text-3xl"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                    24/7 Professional IT Support
+                </h1>
+                <p class="text-xl text-gray-100 mb-8">
+                    Round-the-clock technical support and maintenance to ensure your systems operate at peak performance. Remote and on-site support available.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                        Start Free Trial
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-purple-600 transition">
+                        Call: +91 96112 95116
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                        Comprehensive IT Support Solutions
+                    </h2>
+                    <p class="text-gray-600 text-lg mb-8">
+                        Our certified IT support team provides comprehensive technical assistance to keep your business running smoothly. We offer remote support, on-site services, and proactive maintenance to prevent issues before they occur.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">24/7 Availability</h4>
+                                <p class="text-gray-600">Round-the-clock support for critical issues</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Certified Engineers</h4>
+                                <p class="text-gray-600">Microsoft, Cisco, and CompTIA certified professionals</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">SLA Guaranteed</h4>
+                                <p class="text-gray-600">Service level agreements with guaranteed response times</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1521737706096-c9582f184d20?auto=format&fit=crop&w=800&q=80" 
+                         alt="IT Support" 
+                         class="rounded-2xl shadow-2xl w-full">
+                    <div class="absolute -bottom-6 -right-6 bg-green-600 text-white p-4 rounded-xl shadow-xl">
+                        <div class="text-3xl font-bold">24/7</div>
+                        <div class="text-sm">Support Available</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Services -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Support Services</h2>
+                <p class="text-gray-600 text-lg">Complete IT support solutions for your business</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-desktop text-green-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Remote Support</h3>
+                    <p class="text-gray-600 mb-4">Instant remote assistance for software issues, configuration, and troubleshooting.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Secure remote access</li>
+                        <li>• Real-time screen sharing</li>
+                        <li>• Instant problem resolution</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-user-tie text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">On-Site Support</h3>
+                    <p class="text-gray-600 mb-4">Professional technicians visit your location for hardware issues and installations.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Hardware installation</li>
+                        <li>• Network setup</li>
+                        <li>• Emergency repairs</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-line text-purple-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">System Monitoring</h3>
+                    <p class="text-gray-600 mb-4">Proactive monitoring to prevent issues and optimize system performance.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• 24/7 system monitoring</li>
+                        <li>• Performance optimization</li>
+                        <li>• Automated alerts</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-alt text-red-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Security Management</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive security support including updates, patches, and threat protection.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Security updates</li>
+                        <li>• Vulnerability management</li>
+                        <li>• Threat detection</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-database text-yellow-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Backup & Recovery</h3>
+                    <p class="text-gray-600 mb-4">Automated backup solutions and disaster recovery planning.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Automated backups</li>
+                        <li>• Cloud storage</li>
+                        <li>• Disaster recovery</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-users text-indigo-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">User Training</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive training for your staff on software and best practices.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Software training</li>
+                        <li>• Security awareness</li>
+                        <li>• Best practices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Process -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">How Our Support Works</h2>
+                <p class="text-gray-600 text-lg">Simple, efficient, and reliable support process</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="process-step text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">1. Contact Us</h3>
+                    <p class="text-gray-600 text-sm">Call, email, or chat with our support team</p>
+                </div>
+                
+                <div class="process-step text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-search text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">2. Diagnose Issue</h3>
+                    <p class="text-gray-600 text-sm">Quick assessment of the problem</p>
+                </div>
+                
+                <div class="process-step text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-tools text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">3. Resolve Issue</h3>
+                    <p class="text-gray-600 text-sm">Remote or on-site problem resolution</p>
+                </div>
+                
+                <div class="process-step text-center">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-check-circle text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">4. Follow Up</h3>
+                    <p class="text-gray-600 text-sm">Ensure satisfaction and prevent recurrence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Support Plans</h2>
+                <p class="text-gray-600 text-lg">Flexible plans to meet your business needs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Basic Support</h3>
+                    <div class="text-4xl font-bold text-green-600 mb-6">₹2,999<span class="text-lg text-gray-600">/month</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            9 AM - 6 PM support
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Remote support only
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Email & chat support
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            5 users included
+                        </li>
+                    </ul>
+                    <button class="w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition">
+                        Get Started
+                    </button>
+                </div>
+                
+                <div class="bg-green-600 text-white rounded-2xl p-8 shadow-lg hover-lift transform scale-105">
+                    <div class="bg-yellow-400 text-green-900 text-sm font-bold px-3 py-1 rounded-full inline-block mb-4">POPULAR</div>
+                    <h3 class="text-2xl font-bold mb-4">Business Support</h3>
+                    <div class="text-4xl font-bold mb-6">₹5,999<span class="text-lg opacity-80">/month</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            24/7 support
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            Remote & on-site support
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            Phone, email & chat
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            25 users included
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            Priority response
+                        </li>
+                    </ul>
+                    <button class="w-full bg-white text-green-600 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                        Get Started
+                    </button>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Enterprise Support</h3>
+                    <div class="text-4xl font-bold text-green-600 mb-6">₹12,999<span class="text-lg text-gray-600">/month</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            24/7 dedicated support
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            On-site engineer
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            All channels support
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Unlimited users
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Custom SLA
+                        </li>
+                    </ul>
+                    <button class="w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Client Success Stories</h2>
+                <p class="text-gray-600 text-lg">See how we've helped businesses like yours</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=100&q=80" 
+                             alt="Client" 
+                             class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Rohit Sharma</h4>
+                            <p class="text-gray-600 text-sm">Tech Startup CEO</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "AR IT Solutions' 24/7 support has been invaluable. Their remote support team resolves issues within minutes, keeping our operations running smoothly."
+                    </p>
+                    <div class="text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=100&q=80" 
+                             alt="Client" 
+                             class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Priya Nair</h4>
+                            <p class="text-gray-600 text-sm">IT Manager</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "The proactive monitoring system has prevented countless issues. Their team is knowledgeable and always available when we need them."
+                    </p>
+                    <div class="text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" 
+                             alt="Client" 
+                             class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Amit Patel</h4>
+                            <p class="text-gray-600 text-sm">Operations Director</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Outstanding service! Their on-site support team is professional and efficient. Worth every penny for the peace of mind."
+                    </p>
+                    <div class="text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-green-600 to-teal-600 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Need Reliable IT Support?</h2>
+            <p class="text-xl mb-8 opacity-90">
+                Start with a free consultation and experience our professional support services.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-green-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                    Start Free Trial
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-green-600 transition">
+                    Call Now: +91 96112 95116
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-teal-500 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-laptop text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">AR IT Solutions</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Expert IT services, fast computer repair, and dedicated technical support for your business.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="computer-repair.html" class="hover:text-white transition">Computer Repair</a></li>
+                        <li><a href="it-support.html" class="hover:text-white transition">IT Support</a></li>
+                        <li><a href="data-recovery.html" class="hover:text-white transition">Data Recovery</a></li>
+                        <li><a href="network-setup.html" class="hover:text-white transition">Network Setup</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p><i class="fas fa-phone mr-2"></i> +91 96112 95116</p>
+                        <p><i class="fas fa-envelope mr-2"></i> info@aritsolutions.tech</p>
+                        <p><i class="fas fa-map-marker-alt mr-2"></i> Mumbai, India</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 AR IT Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+</html>

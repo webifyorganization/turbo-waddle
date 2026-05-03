@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AR IT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Google Sans', sans-serif; font-weight: 400; }
+        
+        .hero-gradient { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-shadow { box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        
+        .team-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .team-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+        }
+        
+        .value-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .value-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 3rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            width: 2rem;
+            height: 2rem;
+            background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 1rem;
+            top: 2.5rem;
+            width: 2px;
+            height: calc(100% - 2rem);
+            background: #e5e7eb;
+        }
+        
+        .timeline-item:last-child::after {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-teal-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-laptop text-white"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gray-800">AR IT Solutions</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-teal-500 transition">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-teal-500 transition">Services</a>
+                    <a href="about.html" class="text-teal-500 font-medium">About</a>
+                    <a href="#" class="text-gray-600 hover:text-teal-500 transition">Contact</a>
+                </div>
+                <button class="bg-teal-500 text-white px-6 py-2 rounded-full hover:bg-teal-600 transition hidden md:block">
+                    Get Started
+                </button>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="outline-none mobile-menu-button">
+                        <svg class="w-6 h-6 text-gray-800" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                            <path d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu hidden md:hidden">
+            <ul class="">
+                <li><a href="index.html" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Home</a></li>
+                <li><a href="services.html" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Services</a></li>
+                <li><a href="about.html" class="block text-sm px-2 py-4 text-white bg-teal-500 font-semibold">About</a></li>
+                <li><a href="#" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Contact</a></li>
+                <li><button class="w-full text-left block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300 text-teal-600 font-semibold">Get Started</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                    About AR IT Solutions
+                </h1>
+                <p class="text-xl text-gray-100 mb-8">
+                    Your trusted partner for comprehensive IT solutions since 2011. We're dedicated to providing expert technical support, fast computer repair, and innovative technology solutions for businesses and individuals.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                        Meet Our Team
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-purple-600 transition">
+                        Contact Us
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Story -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                        Our Story
+                    </h2>
+                    <p class="text-gray-600 text-lg mb-6">
+                        Founded in 2011, AR IT Solutions began as a small computer repair shop with a simple mission: to provide honest, reliable, and affordable IT services to our community.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-6">
+                        Over the years, we've grown from a two-person operation to a team of 25+ certified professionals serving hundreds of businesses and thousands of individual clients across Mumbai and beyond.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-8">
+                        Our commitment to excellence and customer satisfaction has earned us the reputation as one of the most trusted IT service providers in the region.
+                    </p>
+                    <div class="grid grid-cols-3 gap-8 text-center">
+                        <div>
+                            <div class="text-3xl font-bold text-teal-600 mb-2">15+</div>
+                            <div class="text-gray-600">Years Experience</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-teal-600 mb-2">10,000+</div>
+                            <div class="text-gray-600">Happy Clients</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-teal-600 mb-2">25+</div>
+                            <div class="text-gray-600">Team Members</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="images/abt.jpg" 
+                         alt="Our Office" 
+                         class="rounded-2xl shadow-2xl w-full">
+                    <div class="absolute -bottom-6 -right-6 bg-teal-600 text-white p-4 rounded-xl shadow-xl">
+                        <div class="text-3xl font-bold">2011</div>
+                        <div class="text-sm">Founded</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Mission & Vision</h2>
+                <p class="text-gray-600 text-lg">The principles that guide everything we do</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bullseye text-teal-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Mission</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        To provide exceptional IT solutions that empower businesses and individuals to achieve their goals through reliable, innovative, and affordable technology services.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-eye text-purple-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Vision</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        To be the leading IT solutions provider known for our technical expertise, customer-centric approach, and commitment to driving digital transformation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Core Values</h2>
+                <p class="text-gray-600 text-lg">The values that define our culture and guide our decisions</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="value-card text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-handshake text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Integrity</h3>
+                    <p class="text-gray-600">We operate with honesty and transparency in all our dealings</p>
+                </div>
+                
+                <div class="value-card text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-award text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Excellence</h3>
+                    <p class="text-gray-600">We strive for the highest quality in everything we do</p>
+                </div>
+                
+                <div class="value-card text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-lightbulb text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Innovation</h3>
+                    <p class="text-gray-600">We embrace new technologies and creative solutions</p>
+                </div>
+                
+                <div class="value-card text-center">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heart text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Customer Focus</h3>
+                    <p class="text-gray-600">Our customers' success is our success</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Meet Our Team</h2>
+                <p class="text-gray-600 text-lg">The talented professionals behind our success</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="team-card text-center">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" 
+                         alt="Team Member" 
+                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Rahul Sharma</h3>
+                    <p class="text-teal-600 font-semibold mb-3">Founder & CEO</p>
+                    <p class="text-gray-600 text-sm mb-4">15+ years in IT solutions and business management</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-teal-600 transition">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-600 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="team-card text-center">
+                    <img src="images/team.jpg" 
+                         alt="Team Member" 
+                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Priya Nair</h3>
+                    <p class="text-teal-600 font-semibold mb-3">Technical Director</p>
+                    <p class="text-gray-600 text-sm mb-4">12+ years in network engineering and cybersecurity</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-teal-600 transition">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-600 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="team-card text-center">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80" 
+                         alt="Team Member" 
+                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Amit Patel</h3>
+                    <p class="text-teal-600 font-semibold mb-3">Lead Technician</p>
+                    <p class="text-gray-600 text-sm mb-4">10+ years in hardware repair and data recovery</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-teal-600 transition">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-600 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="team-card text-center">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" 
+                         alt="Team Member" 
+                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Sarah Johnson</h3>
+                    <p class="text-teal-600 font-semibold mb-3">Customer Success Manager</p>
+                    <p class="text-gray-600 text-sm mb-4">8+ years in customer service and relationship management</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-teal-600 transition">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-600 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Journey</h2>
+                <p class="text-gray-600 text-lg">Milestones that shaped our growth</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-8">
+                    <div class="timeline-item">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-calendar text-white text-sm"></i>
+                            <span class="ml-2 font-bold text-gray-800">2011</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Company Founded</h3>
+                        <p class="text-gray-600">Started as a small computer repair shop in Mumbai</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-calendar text-white text-sm"></i>
+                            <span class="ml-2 font-bold text-gray-800">2015</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Expanded Services</h3>
+                        <p class="text-gray-600">Added IT support and network setup services</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-calendar text-white text-sm"></i>
+                            <span class="ml-2 font-bold text-gray-800">2018</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Moved to Larger Facility</h3>
+                        <p class="text-gray-600">Opened our current office with advanced repair lab</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-calendar text-white text-sm"></i>
+                            <span class="ml-2 font-bold text-gray-800">2021</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">10 Years Anniversary</h3>
+                        <p class="text-gray-600">Celebrated serving over 10,000 happy customers</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-calendar text-white text-sm"></i>
+                            <span class="ml-2 font-bold text-gray-800">2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Digital Transformation</h3>
+                        <p class="text-gray-600">Launched new cybersecurity and cloud services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-teal-500 to-blue-600 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Work With Us?</h2>
+            <p class="text-xl mb-8 opacity-90">
+                Join thousands of satisfied customers who trust us with their IT needs. Let's discuss how we can help your business thrive.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-teal-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                    Get Started
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-teal-600 transition">
+                    Contact Our Team
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-teal-500 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-laptop text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">AR IT Solutions</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Expert IT services, fast computer repair, and dedicated technical support for your business.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="computer-repair.html" class="hover:text-white transition">Computer Repair</a></li>
+                        <li><a href="it-support.html" class="hover:text-white transition">IT Support</a></li>
+                        <li><a href="data-recovery.html" class="hover:text-white transition">Data Recovery</a></li>
+                        <li><a href="network-setup.html" class="hover:text-white transition">Network Setup</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p><i class="fas fa-phone mr-2"></i> +91 96112 95116</p>
+                        <p><i class="fas fa-envelope mr-2"></i> info@aritsolutions.tech</p>
+                        <p><i class="fas fa-map-marker-alt mr-2"></i> Mumbai, India</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 AR IT Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+</html>

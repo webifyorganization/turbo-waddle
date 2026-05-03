@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Setup Services | AR IT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Google Sans', sans-serif; font-weight: 400; }
+        
+        .hero-gradient { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-shadow { box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        
+        .service-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+        }
+        
+        .process-step {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .process-step:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-teal-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-laptop text-white"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gray-800">AR IT Solutions</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-teal-500 transition">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-teal-500 transition">Services</a>
+                    <a href="about.html" class="text-gray-600 hover:text-teal-500 transition">About</a>
+                    <a href="#" class="text-gray-600 hover:text-teal-500 transition">Contact</a>
+                </div>
+                <button class="bg-teal-500 text-white px-6 py-2 rounded-full hover:bg-teal-600 transition hidden md:block">
+                    Get Started
+                </button>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="outline-none mobile-menu-button">
+                        <svg class="w-6 h-6 text-gray-800" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                            <path d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu hidden md:hidden">
+            <ul class="">
+                <li><a href="index.html" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Home</a></li>
+                <li><a href="services.html" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Services</a></li>
+                <li><a href="about.html" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">About</a></li>
+                <li><a href="#" class="block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300">Contact</a></li>
+                <li><button class="w-full text-left block text-sm px-2 py-4 hover:bg-teal-50 transition duration-300 text-teal-600 font-semibold">Get Started</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="w-20 h-20 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-network-wired text-purple-600 text-3xl"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                    Professional Network Setup & Management
+                </h1>
+                <p class="text-xl text-gray-100 mb-8">
+                    Design, install, and manage robust network infrastructure for optimal performance and security. WiFi optimization, server configuration, and network monitoring.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                        Free Network Audit
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-purple-600 transition">
+                        Call: +91 96112 95116
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                        Comprehensive Network Solutions
+                    </h2>
+                    <p class="text-gray-600 text-lg mb-8">
+                        Our certified network engineers design and implement scalable network solutions tailored to your business needs. From small office setups to enterprise-grade infrastructure, we ensure reliable connectivity and robust security.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Certified Engineers</h4>
+                                <p class="text-gray-600">Cisco, CompTIA Network+ certified professionals</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Scalable Solutions</h4>
+                                <p class="text-gray-600">Networks that grow with your business</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">24/7 Monitoring</h4>
+                                <p class="text-gray-600">Continuous network performance monitoring</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc48?auto=format&fit=crop&w=800&q=80" 
+                         alt="Network Setup" 
+                         class="rounded-2xl shadow-2xl w-full">
+                    <div class="absolute -bottom-6 -right-6 bg-purple-600 text-white p-4 rounded-xl shadow-xl">
+                        <div class="text-3xl font-bold">99.9%</div>
+                        <div class="text-sm">Network Uptime</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Network Services -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Network Services</h2>
+                <p class="text-gray-600 text-lg">Complete network infrastructure solutions</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-wifi text-purple-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">WiFi Installation</h3>
+                    <p class="text-gray-600 mb-4">Professional WiFi setup with optimal coverage and security for your entire facility.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Site survey and planning</li>
+                        <li>• Access point placement</li>
+                        <li>• Network optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-alt text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Network Security</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive security solutions to protect your network from cyber threats.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Firewall configuration</li>
+                        <li>• VPN setup</li>
+                        <li>• Security audits</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-server text-green-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Server Configuration</h3>
+                    <p class="text-gray-600 mb-4">Complete server setup, configuration, and maintenance for optimal performance.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Hardware installation</li>
+                        <li>• Software configuration</li>
+                        <li>• Backup systems</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-line text-red-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Network Monitoring</h3>
+                    <p class="text-gray-600 mb-4">24/7 monitoring to ensure optimal performance and quick issue resolution.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Real-time monitoring</li>
+                        <li>• Performance analytics</li>
+                        <li>• Alert systems</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-cloud text-yellow-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Cloud Integration</h3>
+                    <p class="text-gray-600 mb-4">Seamless integration with cloud services for hybrid network solutions.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Cloud connectivity</li>
+                        <li>• Hybrid setup</li>
+                        <li>• Data synchronization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-cogs text-indigo-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Network Optimization</h3>
+                    <p class="text-gray-600 mb-4">Performance tuning and optimization for maximum network efficiency.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Bandwidth optimization</li>
+                        <li>• Traffic management</li>
+                        <li>• Load balancing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Setup Process -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Network Setup Process</h2>
+                <p class="text-gray-600 text-lg">Systematic approach to perfect network implementation</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="process-step text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-search text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">1. Site Survey</h3>
+                    <p class="text-gray-600 text-sm">Comprehensive assessment of your current infrastructure</p>
+                </div>
+                
+                <div class="process-step text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-drafting-compass text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">2. Network Design</h3>
+                    <p class="text-gray-600 text-sm">Custom network architecture for your needs</p>
+                </div>
+                
+                <div class="process-step text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-tools text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">3. Implementation</h3>
+                    <p class="text-gray-600 text-sm">Professional installation and configuration</p>
+                </div>
+                
+                <div class="process-step text-center">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-check-circle text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">4. Testing</h3>
+                    <p class="text-gray-600 text-sm">Thorough testing and performance validation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Network Service Packages</h2>
+                <p class="text-gray-600 text-lg">Flexible pricing for businesses of all sizes</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Small Office</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-6">₹4,999<span class="text-lg text-gray-600">/one-time</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Up to 20 users
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Basic WiFi setup
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            File sharing setup
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Basic security
+                        </li>
+                    </ul>
+                    <button class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">
+                        Get Quote
+                    </button>
+                </div>
+                
+                <div class="bg-purple-600 text-white rounded-2xl p-8 shadow-lg hover-lift transform scale-105">
+                    <div class="bg-yellow-400 text-purple-900 text-sm font-bold px-3 py-1 rounded-full inline-block mb-4">POPULAR</div>
+                    <h3 class="text-2xl font-bold mb-4">Business Network</h3>
+                    <div class="text-4xl font-bold mb-6">₹12,999<span class="text-lg opacity-80">/one-time</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            Up to 100 users
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            Enterprise WiFi
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            Server setup
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            Advanced security
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-2"></i>
+                            3 months support
+                        </li>
+                    </ul>
+                    <button class="w-full bg-white text-purple-600 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                        Get Quote
+                    </button>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Enterprise</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-6">Custom<span class="text-lg text-gray-600">/pricing</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Unlimited users
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Multi-site setup
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Advanced infrastructure
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Enterprise security
+                        </li>
+                        <li class="flex items-center text-gray-600">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Ongoing support
+                        </li>
+                    </ul>
+                    <button class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-purple-600 to-indigo-600 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Upgrade Your Network?</h2>
+            <p class="text-xl mb-8 opacity-90">
+                Get a free network audit and consultation. Let us design the perfect network solution for your business.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                    Free Network Audit
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-purple-600 transition">
+                    Call Now: +91 96112 95116
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-teal-500 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-laptop text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">AR IT Solutions</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Expert IT services, fast computer repair, and dedicated technical support for your business.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="computer-repair.html" class="hover:text-white transition">Computer Repair</a></li>
+                        <li><a href="it-support.html" class="hover:text-white transition">IT Support</a></li>
+                        <li><a href="data-recovery.html" class="hover:text-white transition">Data Recovery</a></li>
+                        <li><a href="network-setup.html" class="hover:text-white transition">Network Setup</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p><i class="fas fa-phone mr-2"></i> +91 96112 95116</p>
+                        <p><i class="fas fa-envelope mr-2"></i> info@aritsolutions.tech</p>
+                        <p><i class="fas fa-map-marker-alt mr-2"></i> Mumbai, India</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 AR IT Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+</html>
